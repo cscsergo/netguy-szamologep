@@ -57,7 +57,7 @@ svg{display:block}
 [data-look=dark] .toggle i{transform:translateX(46px)}
 [data-look=dark] .sun,[data-look=light] .moon{display:none}
 
-.brand{flex:none;margin-top:12px;text-align:center;font:400 20px/1.2 Audiowide,sans-serif;letter-spacing:.02em}
+.brand{flex:none;margin-top:18px;text-align:center;font:400 20px/1.2 Audiowide,sans-serif;letter-spacing:.02em}
 .brand span{color:var(--brand)}
 
 .screen{flex:1;min-height:0;display:flex;flex-direction:column;padding:8px 22px 10px;text-align:right}
@@ -116,8 +116,6 @@ svg{display:block}
     </button>
   </div>
 
-  <h1 class="brand">NetguY <span>Calculator</span></h1>
-
   <section class="screen">
     <div class="log" id="log"></div>
     <div class="expr" id="expr"></div>
@@ -140,6 +138,8 @@ svg{display:block}
     <button class="key" data-k="N" aria-label="Előjelváltás">+/−</button>
     <button class="key op" data-k="=" aria-label="Egyenlő">=</button>
   </section>
+
+  <h1 class="brand">NetguY <span>Calculator</span></h1>
 
   <div class="shade" id="shade" hidden></div>
   <section class="sheet" id="sheet" role="dialog" aria-label="Előzmények" hidden>
