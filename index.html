@@ -41,7 +41,9 @@ svg{display:block}
 
 .app{position:relative;width:100%;height:100vh;height:100dvh;overflow:hidden;
   display:flex;flex-direction:column;background:linear-gradient(180deg,var(--bg1),var(--bg2));
-  padding:calc(env(safe-area-inset-top) + 14px) 0 calc(env(safe-area-inset-bottom) + 20px)}
+  padding:calc(env(safe-area-inset-top) + 14px) 0 max(14px,calc(env(safe-area-inset-bottom) - 10px))}
+@media (display-mode:standalone){.app{height:100vh}}
+@media (max-width:519px){body{background:var(--bg2)}}
 @media (min-width:520px) and (min-height:560px){
   .app{width:390px;height:min(820px,calc(100dvh - 32px));border-radius:44px;
     box-shadow:0 24px 60px rgba(0,0,0,.35);padding:22px 0 28px}
@@ -57,7 +59,7 @@ svg{display:block}
 [data-look=dark] .toggle i{transform:translateX(46px)}
 [data-look=dark] .sun,[data-look=light] .moon{display:none}
 
-.brand{flex:none;margin-top:18px;text-align:center;font:400 20px/1.2 Audiowide,sans-serif;letter-spacing:.02em}
+.brand{flex:none;margin-top:16px;text-align:center;font:400 20px/1.2 Audiowide,sans-serif;letter-spacing:.02em}
 .brand span{color:var(--brand)}
 
 .screen{flex:1;min-height:0;display:flex;flex-direction:column;padding:8px 22px 10px;text-align:right}
