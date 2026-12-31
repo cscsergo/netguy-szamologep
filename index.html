@@ -366,6 +366,7 @@ svg{display:block}
   window.addEventListener('resize',function(){fit();$('log').scrollTop=1e6});
   theme();drawHistory();draw();
 })();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 </script>
 </body>
 </html>
